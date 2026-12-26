@@ -103,8 +103,8 @@
                 "Name[zh_TW]": "Mikel Johnson"
             },
             {
-                "Email": "biglinux.com.br",
-                "Name": "Bruno Goncalves"
+                "Email": "deguos@v.cd",
+                "Name": "DeguOS"
             }
         ],
         "Category": "Application Launchers",
@@ -157,15 +157,12 @@
         "Description[zh_CN]": "应用程序启动器",
         "Description[zh_TW]": "開啟應用程式用的啟動器",
         "EnabledByDefault": true,
-        "Icon": "big-favicon-new",
-        "Id": "org.biglinux.appsmenu",
+        "Icon": "degu-favicon",
+        "Id": "deguos.plasma.appsmenu",
         "License": "GPL-2.0+",
-        "Name": "BigLinux Application Launcher",
-        "Name[es]": "Lanzador de Aplicaciones de BigLinux",
-        "Name[pt]": "Lançador de Aplicações BigLinux",
-        "Name[pt_BR]": "Lançador de aplicativos BigLinux",
-        "Website": "https://github.com/biglinux/plasma-appsmenu-biglinux",
-        "BugReportUrl": "https://github.com/biglinux/plasma-appsmenu-biglinux/issues"
+        "Name": "Application Launcher",
+        "Website": "https://deguos.cc.cd/blog/plasma/deguos-plasma-appsmenu",
+        "BugReportUrl": "https://deguos.cc.cd/bugs/plasma/deguos-plasma-appsmenu"
     },
     "X-Plasma-API-Minimum-Version": "6.0",
     "X-Plasma-RequiredExtensions": [

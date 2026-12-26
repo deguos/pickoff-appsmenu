@@ -1,14 +1,14 @@
-# Maintainer: Bruno Goncalves <bigbruno@gmail.com>
+# Maintainer: DeguOS <deguos@v.cd>
 
-pkgname=plasma-appsmenu-biglinux
+pkgname=plasma-appsmenu-deguos
 pkgver=$(date +%y.%m.%d)
 pkgrel=$(date +%H%M)
 arch=('any')
 license=('GPL')
-url="https://github.com/biglinux/plasma-appsmenu-biglinux"
-pkgdesc="Fork with simplified interface for kickoff plasma Menu"
+url="https://deguos.cc.cd/blog/plasma/deguos-plasma-appsmenu"
+pkgdesc="Application Launcher"
 depends=('plasma-desktop')
-source=("git+https://github.com/biglinux/plasma-appsmenu-biglinux.git")
+source=("git+https://github.com/deguos/pickoff-appsmenu.git")
 md5sums=(SKIP)
 if [ -e "${pkgname}.install" ];then
     install=${pkgname}.install
